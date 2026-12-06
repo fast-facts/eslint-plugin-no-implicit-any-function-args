@@ -30,7 +30,7 @@
     "@typescript-eslint/rule-tester": "^8.73.0",
     "copyfiles": "^2.4.1",
     "eslint": "^10.15.0",
-    "eslint-config-final": "^1.11.13",
+    "eslint-config-final": "^1.11.14",
     "ts-api-utils": "^2.5.0",
     "tslib": "^2.9.1",
     "typescript-eslint": "^8.73.0",
